@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Progress Tracker</title>
+</head>
+
+<body>
+
+  <main>
+
+    <div class="background-blurs">
+      <div class="blur-circle circle-1"></div>
+      <div class="blur-circle circle-2"></div>
+      <div class="blur-circle circle-3"></div>
+      <div class="blur-circle circle-4"></div>
+    </div>
+
+    <div class="loading-screen" id="loading-screen">
+      <div class="loader" id="loader"></div>
+      <p id="loading-message">Loading contributions...</p>
+      <button class="retry-button" id="retry-button" hidden>
+        Try again
+      </button>
+    </div>
+
+    <header class="hero-card">
+
+      <div class="left-section">
+        <div class="project-title">
+          <h2>Rechargeable Batteries and Chargers</h2>
+        </div>
+
+        <div class="target-amount">
+          <p>Target: <span class="total-target" id="total-target">₦41,000</span></p>
+          <span class="status" id="status-badge">ONGOING</span>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <div class="circular-progress" id="circular-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+
+          <svg class="progress-ring" width="160" height="160" viewBox="0 0 160 160">
+            <circle class="ring-track" cx="80" cy="80" r="72"></circle>
+            <circle class="ring-fill" id="overall-ring" cx="80" cy="80" r="72"></circle>
+          </svg>
+
+          <span class="ring-percentage" id="overall-percentage">0%</span>
+
+        </div>
+      </div>
+
+    </header>
+
+    <section>
+
+      <div class="section-header">
+        <h3>Members' Progress</h3>
+        <span class="contributor-count">11 Contributors</span>
+      </div>
+
+      <!-- Contributors List -->
+      <div class="contributor-wrapper">
+
+        <ul class="contributor-list" id="contributor-list">
+          <li class="contributor-item"></li>
+        </ul>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
