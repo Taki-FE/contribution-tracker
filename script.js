@@ -135,5 +135,3 @@ async function fetchTrackerData() {
 document.getElementById("retry-button").addEventListener("click", fetchTrackerData);
 
 fetchTrackerData();
-
-setInterval(fetchTrackerData, 60000);

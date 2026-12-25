@@ -214,7 +214,6 @@ main.loaded .contributors-section {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  /* padding: 1px; */
   background: linear-gradient(
     130deg,
     rgba(255, 255, 255, 0.22) 0%,
@@ -239,7 +238,6 @@ main.loaded .contributors-section {
 }
 
 .left-section {
-  /* width: 175px; */
   flex: 1;
   min-width: 0;
   display: flex;
@@ -289,6 +287,7 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding-right: 18px;
 }
 
 .circular-progress {
@@ -297,8 +296,8 @@ h2 {
   --circumference: calc(2 * 3.14159 * var(--radius));
 
   position: relative;
-  width: 160px;
-  height: 160px;
+  width: 120px;
+  height: 120px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -333,7 +332,7 @@ h2 {
 
 .ring-percentage {
   position: absolute;
-  font-size: 32px;
+  font-size: 26px;
   font-weight: 900;
   color: #B9BED2;
 }
